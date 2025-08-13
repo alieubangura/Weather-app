@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  background: #1e293b;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  width: 200px;
+}
+
+.search-bar button {
+  margin-left: 10px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.current-weather {
+  text-align: center;
+  padding: 30px 20px;
+  background: linear-gradient(to bottom, #0ea5e9, #0284c7);
+}
+
+.current-weather h1 {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+.current-weather img {
+  width: 80px;
+}
+
+.forecast {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 20px;
+  background: #1e293b;
+}
+
+.forecast-card {
+  min-width: 140px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.forecast-card img {
+  width: 50px;
+}
+
+footer {
+  background: #0f172a;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+/* Style for dropdown */
+#citySelect {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  appearance: none; /* Remove default arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="white" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 16px;
+  transition: background-color 0.3s ease;
+  max-width: 180px;
+}
+
+/* Hover and focus states */
+#citySelect:hover,
+#citySelect:focus {
+  background-color: rgba(255, 255, 255, 0.3);
+  outline: none;
+  color: black;
+}

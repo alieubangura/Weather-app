@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WeatherForecast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+  <div class="logo">WeatherForecast</div>
+  <div class="search-bar">
+    <select id="citySelect">
+      <option value="">Select a city...</option>
+      <option value="Monrovia">Monrovia</option>
+      <option value="London">London</option>
+      <option value="New York">New York</option>
+      <option value="Tokyo">Tokyo</option>
+      <option value="Paris">Paris</option>
+      <option value="Sydney">Sydney</option>
+      <option value="Cape Town">Cape Town</option>
+      <option value="Dubai">Dubai</option>
+      <option value="Beijing">Beijing</option>
+    </select>
+    <input type="text" id="cityInput" placeholder="Or search city..." />
+    <button id="searchBtn">🔍</button>
+  </div>
+</header>
+
+
+  <main>
+    <section id="currentWeather" class="current-weather"></section>
+    <section id="forecast" class="forecast"></section>
+  </main>
+
+  <footer>
+    <p>Weather data from WeatherAPI.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
